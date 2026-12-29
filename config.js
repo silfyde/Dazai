@@ -1,2 +1,1 @@
-// Valeurs publiques Supabase uniquement.
-window.DAZAI_CONFIG = { supabaseUrl: '', supabaseKey: '' };
+window.DAZAI_CONFIG = {supabaseUrl:'https://frgnsbfxeqsylsenhzju.supabase.co',supabaseKey:'sb_publishable_e5zRSp6uFV5lsZ9Ytn52Gg_VYCI-5Q4'};
